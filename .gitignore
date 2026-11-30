@@ -1,0 +1,37 @@
+# Dependencies and builds
+node_modules/
+dist/
+build/
+coverage/
+.vite/
+.cache/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Databases and local data
+*.db
+*.sqlite
+*.sqlite3
+data/
+uploads/
+storage/
+backups/
+
+# Logs and temporary files
+*.log
+logs/
+tmp/
+temp/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
