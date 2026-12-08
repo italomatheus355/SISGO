@@ -1,72 +1,66 @@
-# SISGO — Sistema de Gestão Operacional
+<div align="center">
 
-O **SISGO** é uma plataforma web destinada ao apoio à gestão operacional e administrativa de Organizações Militares.
+# SISGO
+### Sistema de Gerenciamento Operacional
 
-Este repositório inicia uma base de desenvolvimento independente do antigo SISTOLDA. A aplicação será evoluída de forma incremental, com foco em simplicidade operacional, segurança, baixo consumo de recursos, rastreabilidade e facilidade de implantação em ambientes locais.
+**Plataforma web para organização e acompanhamento de rotinas operacionais e administrativas.**
 
-## Objetivos
+</div>
 
-- Centralizar controles operacionais e administrativos.
-- Permitir configuração institucional independente por Organização Militar.
-- Manter dados e backups isolados por instalação.
-- Oferecer interface responsiva para a rede interna.
-- Facilitar instalação, atualização, diagnóstico e recuperação.
+---
 
-## Módulos planejados
+## Sobre o projeto
 
-### Operacionais
-- Controle de chaves.
-- Controle de viaturas.
-- Controle de materiais.
-- Controle de visitantes.
+O **SISGO** é um sistema web desenvolvido para centralizar informações e apoiar atividades de controle e gestão em uma organização. A proposta é substituir registros dispersos e processos manuais por fluxos digitais, com consulta rápida, rastreabilidade e uma interface única.
 
-### Administrativos
-- Gestão de pessoal e efetivo.
-- Programação e acompanhamento de férias e afastamentos.
-- Emissão de documentos e identidade funcional, conforme modelos e fluxos autorizados pela OM.
-- Relatórios e consultas administrativas.
+O projeto foi concebido a partir de necessidades operacionais reais e evoluiu para uma aplicação com módulos integrados, perfis de acesso, relatórios e recursos de auditoria.
 
-### Administração da instalação
-- Cadastro e identidade institucional da OM.
-- Usuários, perfis e permissões.
-- Auditoria de operações.
-- Backup, restauração e diagnóstico.
+## Funcionalidades
 
-Os módulos acima são planejamento, não funcionalidades já implementadas.
+- **Controle de chaves:** acompanhamento de retiradas, devoluções e situação dos itens.
+- **Controle de viaturas:** registro de movimentações e informações de utilização.
+- **Controle de visitantes:** cadastro e acompanhamento de entradas e saídas.
+- **Controle de materiais:** organização e consulta de materiais.
+- **Gestão de pessoas:** cadastro e administração de usuários e pessoas.
+- **Dashboard:** visão consolidada de informações e indicadores.
+- **Relatórios e backups:** geração de relatórios e rotinas de cópia de segurança.
+- **Auditoria e usuários:** apoio à rastreabilidade das operações e ao controle de acesso.
 
-## Arquitetura pretendida
+> Os recursos de biometria dependem da integração com o equipamento e do ambiente em que a aplicação é implantada. Não são apresentados aqui dados biométricos ou informações reais de usuários.
 
-A solução deverá separar interface, API, persistência e configuração da instalação. A arquitetura e o banco definitivos serão estabelecidos após auditoria do código legado e validação de requisitos. A primeira implantação de referência será avaliada no ambiente Windows já conhecido; Ubuntu Server poderá ser homologado separadamente. O desenvolvimento não ficará acoplado a um único sistema operacional.
+## Interface
 
-## Estrutura planejada
+As imagens de demonstração serão disponibilizadas nesta seção após a preparação de versões próprias para portfólio, com remoção de identificadores, dados operacionais e elementos internos da organização.
 
-```text
-sisgo/
-├── frontend/
-├── backend/
-├── database/
-│   ├── migrations/
-│   └── seeds/
-├── docs/
-├── installer/
-├── backup/
-└── tests/
-```
+## Tecnologias
 
-## Segurança e dados
+A stack técnica deve ser consultada diretamente nos arquivos de configuração e dependências do repositório. Evito listar tecnologias sem validação do código-fonte.
 
-- Não versionar bancos reais, cadastros, fotografias, documentos, assinaturas, carimbos ou arquivos de configuração com segredos.
-- Usar dados fictícios em desenvolvimento e testes.
-- Restringir acesso por função e registrar operações relevantes.
-- Definir política de backup, retenção e restauração antes de implantação.
-- Submeter a solução à avaliação e autorização institucional aplicável antes de uso ou distribuição na Marinha.
+## Meu papel
 
-## Relação com o SISTOLDA
+Projeto desenvolvido por **Italo Matheus**, com atuação na concepção da solução, organização dos módulos, implementação de funcionalidades e evolução da interface e dos fluxos operacionais.
 
-O repositório `sistolda` será preservado como referência histórica e operacional. O SISGO terá ciclo de desenvolvimento, código, configuração e banco próprios. A transferência de código será seletiva, após inspeção, e nunca incluirá automaticamente dados reais, segredos ou arquivos de produção.
+## Objetivos técnicos
+
+- Centralizar rotinas em uma aplicação web.
+- Reduzir registros manuais e retrabalho.
+- Facilitar consulta e acompanhamento das operações.
+- Manter histórico e rastreabilidade das ações.
+- Estruturar uma solução de implantação local, adequada a ambientes com infraestrutura limitada.
 
 ## Status
 
-**Etapa atual:** estruturação inicial do repositório e definição da arquitetura.
+**Projeto funcional — em processo de atualização de identidade visual, documentação e preparação para apresentação em portfólio.**
 
-Consulte `docs/roadmap.md` e `docs/architecture/overview.md`.
+## Observação sobre demonstrações
+
+Este repositório não deve conter dados pessoais, credenciais, registros reais, informações internas, endereços de rede, identificadores de equipamentos ou qualquer conteúdo operacional restrito. As demonstrações públicas devem utilizar dados fictícios e telas previamente sanitizadas.
+
+---
+
+<div align="center">
+
+**SISGO · Sistema de Gerenciamento Operacional**  
+Desenvolvido por Italo Matheus
+
+</div>
