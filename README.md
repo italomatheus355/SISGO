@@ -3,64 +3,120 @@
 # SISGO
 ### Sistema de Gerenciamento Operacional
 
-**Plataforma web para organização e acompanhamento de rotinas operacionais e administrativas.**
+**Plataforma web para centralização de rotinas administrativas e operacionais.**
+
+[![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Node.js](https://img.shields.io/badge/Node.js-Backend-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
+[![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?logo=sqlite&logoColor=white)](https://www.sqlite.org/)
 
 </div>
 
 ---
 
-## Sobre o projeto
+## Visão geral
 
-O **SISGO** é um sistema web desenvolvido para centralizar informações e apoiar atividades de controle e gestão em uma organização. A proposta é substituir registros dispersos e processos manuais por fluxos digitais, com consulta rápida, rastreabilidade e uma interface única.
+O **SISGO** é um sistema web desenvolvido para reunir, em uma única aplicação, diferentes rotinas de controle e acompanhamento organizacional. A solução busca substituir registros dispersos e processos manuais por fluxos digitais, oferecendo consulta centralizada, histórico de movimentações e apoio à tomada de decisão.
 
-O projeto foi concebido a partir de necessidades operacionais reais e evoluiu para uma aplicação com módulos integrados, perfis de acesso, relatórios e recursos de auditoria.
+O projeto nasceu da identificação de necessidades práticas de gestão e foi estruturado em módulos independentes, com interface administrativa, autenticação, persistência de dados e recursos de relatórios.
 
-## Funcionalidades
+## Módulos e funcionalidades
 
-- **Controle de chaves:** acompanhamento de retiradas, devoluções e situação dos itens.
-- **Controle de viaturas:** registro de movimentações e informações de utilização.
-- **Controle de visitantes:** cadastro e acompanhamento de entradas e saídas.
-- **Controle de materiais:** organização e consulta de materiais.
-- **Gestão de pessoas:** cadastro e administração de usuários e pessoas.
-- **Dashboard:** visão consolidada de informações e indicadores.
-- **Relatórios e backups:** geração de relatórios e rotinas de cópia de segurança.
-- **Auditoria e usuários:** apoio à rastreabilidade das operações e ao controle de acesso.
+| Módulo | Recursos principais |
+|---|---|
+| **Chaves** | Cadastro, retirada, devolução e acompanhamento de situação |
+| **Viaturas** | Registro e consulta de movimentações |
+| **Visitantes** | Cadastro e acompanhamento de entradas e saídas |
+| **Materiais** | Organização e controle de materiais |
+| **Pessoas e usuários** | Cadastro, autenticação e administração de acessos |
+| **Dashboard** | Indicadores e visão consolidada dos registros |
+| **Relatórios e backups** | Geração de relatórios e suporte a cópias de segurança |
+| **Auditoria** | Registro de ações para rastreabilidade |
 
-> Os recursos de biometria dependem da integração com o equipamento e do ambiente em que a aplicação é implantada. Não são apresentados aqui dados biométricos ou informações reais de usuários.
-
-## Interface
-
-As imagens de demonstração serão disponibilizadas nesta seção após a preparação de versões próprias para portfólio, com remoção de identificadores, dados operacionais e elementos internos da organização.
+Algumas funcionalidades, como captura biométrica, dependem de equipamento compatível e da configuração do ambiente de implantação.
 
 ## Tecnologias
 
-A stack técnica deve ser consultada diretamente nos arquivos de configuração e dependências do repositório. Evito listar tecnologias sem validação do código-fonte.
+**Interface**
+- React 18
+- TypeScript
+- Vite
+- Tailwind CSS
+- Radix UI
+- TanStack Query
+- Recharts
 
-## Meu papel
+**Servidor e persistência**
+- Node.js
+- Express
+- SQLite com better-sqlite3
+- JSON Web Token (JWT)
+- bcryptjs
 
-Projeto desenvolvido por **Italo Matheus**, com atuação na concepção da solução, organização dos módulos, implementação de funcionalidades e evolução da interface e dos fluxos operacionais.
+**Qualidade e desenvolvimento**
+- Git e GitHub
+- ESLint
+- Vitest
 
-## Objetivos técnicos
+## Visão simplificada da arquitetura
 
-- Centralizar rotinas em uma aplicação web.
-- Reduzir registros manuais e retrabalho.
-- Facilitar consulta e acompanhamento das operações.
-- Manter histórico e rastreabilidade das ações.
-- Estruturar uma solução de implantação local, adequada a ambientes com infraestrutura limitada.
+```text
+Interface Web
+React + TypeScript + Vite
+          |
+          v
+       API HTTP
+     Node.js + Express
+          |
+          v
+    Regras de negócio
+          |
+          v
+       SQLite
+```
+
+A organização em camadas separa a apresentação, as regras de negócio e a persistência, facilitando manutenção e evolução dos módulos.
+
+## Demonstrações
+
+As capturas de tela públicas serão incluídas após revisão e sanitização. Imagens de ambientes reais podem conter nomes de setores, datas, identificadores de equipamentos, informações de movimentação ou outros dados operacionais; por isso, somente versões demonstrativas com dados fictícios serão publicadas.
+
+## Responsabilidades no projeto
+
+Desenvolvido por **Italo Matheus**, com participação na concepção da solução, levantamento de necessidades, estruturação dos módulos, desenvolvimento de funcionalidades, integração entre interface e servidor e evolução da documentação.
+
+## Competências demonstradas
+
+- Desenvolvimento de aplicações web com React e TypeScript.
+- Integração entre front-end e back-end.
+- Construção e consumo de APIs HTTP.
+- Persistência e consulta de dados com SQLite.
+- Autenticação e controle de acesso.
+- Organização de regras de negócio e fluxos operacionais.
+- Versionamento e manutenção com Git.
 
 ## Status
 
-**Projeto funcional — em processo de atualização de identidade visual, documentação e preparação para apresentação em portfólio.**
+**Sistema funcional, em processo de atualização de identidade visual, documentação e preparação de uma demonstração pública.**
 
-## Observação sobre demonstrações
+## Segurança e privacidade
 
-Este repositório não deve conter dados pessoais, credenciais, registros reais, informações internas, endereços de rede, identificadores de equipamentos ou qualquer conteúdo operacional restrito. As demonstrações públicas devem utilizar dados fictícios e telas previamente sanitizadas.
+Este repositório público deve conter exclusivamente código e materiais preparados para divulgação. Não publique:
+- Arquivos `.env`, tokens, senhas ou credenciais.
+- Bancos de dados reais, backups ou registros de usuários.
+- Dados pessoais, biométricos ou operacionais.
+- Endereços IP, nomes internos de servidores ou configurações restritas.
+- Capturas de tela sem revisão prévia.
+
+Para demonstrações, utilize dados fictícios e ambientes isolados.
 
 ---
 
 <div align="center">
 
 **SISGO · Sistema de Gerenciamento Operacional**  
-Desenvolvido por Italo Matheus
+Desenvolvido por **Italo Matheus**
+
+[GitHub](https://github.com/italomatheus355)
 
 </div>
