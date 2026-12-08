@@ -53,9 +53,27 @@ Alguns fluxos podem depender de dispositivos externos e da configuração do amb
 
 ## Galeria de telas
 
-As imagens abaixo demonstram partes da interface: acesso, painel, visitantes, relatórios e fluxos de operação. As capturas foram preparadas para divulgação, com ocultação de identificadores, dados de contexto e informações operacionais que não devem ser expostas em um repositório público.
+As capturas abaixo devem ser imagens reais da aplicação, preparadas para divulgação e revisadas para não expor dados pessoais, credenciais ou informações internas.
 
-![Galeria de telas demonstrativas do SISGO](docs/sisgo-galeria.webp)
+### Acesso ao sistema
+![Tela de acesso do SISGO](docs/screenshots/login.png)
+
+### Dashboard
+![Dashboard do SISGO](docs/screenshots/dashboard.png)
+
+### Módulo de visitantes
+![Módulo de visitantes do SISGO](docs/screenshots/visitantes.png)
+
+### Relatórios e backups
+![Relatórios e backups do SISGO](docs/screenshots/relatorios.png)
+
+### Fluxo de biometria demonstrativo
+![Fluxo demonstrativo de biometria](docs/screenshots/biometria.png)
+
+### Controle de viaturas
+![Módulo de viaturas do SISGO](docs/screenshots/viaturas.png)
+
+**Como adicionar as imagens:** coloque os arquivos com esses nomes na pasta `docs/screenshots/`. Consulte o [guia de capturas](docs/screenshots/README.md) antes de publicar.
 
 ## Organização e arquitetura
 
